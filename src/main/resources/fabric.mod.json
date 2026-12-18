@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "claimregen",
+	"version": "${version}",
+	"name": "Claim Regen",
+	"description": "Claim chunks. Explosions inside claimed chunks regenerate after 5 minutes, chests and all.",
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.claimregen.ClaimRegen"
+		]
+	},
+	"mixins": [
+		"claimregen.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"authors": [
+		"Perwd"
+	],
+	"contact": {
+		"homepage": "https://github.com/Perwds/claim-regen",
+		"sources": "https://github.com/Perwds/claim-regen",
+		"issues": "https://github.com/Perwds/claim-regen/issues"
+	}
+}
